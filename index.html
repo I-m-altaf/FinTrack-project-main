@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+        <div id="main-page">
+            <div id="welcome-box">
+                <div id="wel-div1">
+                    <h2>Welcome Back</h2>
+                    <h5>Login to FinTrack Pro</h5>
+                </div>
+                <div id="wel-div2">
+                    <div id="lebel-div">
+                        <label for="">Username</label>
+                        <input type="text" id="login-username">
+                    </div>
+                    <div id="lebel-div">
+                        <label for="">Password</label>
+                        <input type="password" id="login-password">
+                    </div>
+                    <button id="login-btn">Login</button>
+                    <p id="wel-para">Don't have an account? <span><a id="wel-ancor" href="#register">Register
+                                here</a></span></p>
+                </div>
+            </div>
+            <div id="register-box">
+                <div id="regis-div1">
+                    <h2>Create Account</h2>
+                    <h5>Join FinTrack Pro</h5>
+                </div>
+                <div id="regis-div2">
+                    <div id="lebel-div">
+                        <label for="">Choose a Username</label>
+                        <input type="text" id="register-username">
+                    </div>
+                    <div id="lebel-div">
+                        <label for="">Password</label>
+                        <input type="password" id="register-password">
+                    </div>
+                    <button id="regis-btn">Register</button>
+                    <p id="regis-para">Already have an account? <span><a id="regis-ancor" href="#register">Login
+                                here</a></span></p>
+                </div>
+            </div>
+        </div>
+        <div id="back-page">
+            <div id="back-page-left">
+                <div id="back-page-left-top">
+                    <div id="logo">
+                        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQszocu15H9uzYwKJIkGIw5LZ0uZR6Bx_xC83WpCfEZjlCxAJrl"
+                            alt="">
+                        <div id="lodo-text">
+                            <h5>FinTrack Pro</h5>
+                            <p>Enterprice Finance</p>
+                        </div>
+                    </div>
+                    <div class="dashboard" id="back-page-left-top-div">
+                        <i class="ri-dashboard-line"></i>
+                        <h4>Dashboard</h4>
+                    </div>
+                    <div class="setting" id="back-page-left-top-div">
+                        <i class="ri-settings-5-fill"></i>
+                        <h4>Settings</h4>
+                    </div>
+                </div>
+                <div id="back-page-left-bottom">
+                    <h4><span>+</span> Add Transaction</h4>
+                </div>
+            </div>
+            <div id="back-page-right">
+                <div id="back-page-right-nav">
+                    <h4>Rahul</h4>
+                    <button><span><i class="ri-logout-box-r-line"></i></span>Logout</button>
+                </div>
+                <div id="back-page-right-cont">
+                    <div id="back-page-right-cont-div1">
+                        <h2>Financial Overview</h2>
+                        <p>Real-time tracking application</p>
+                    </div>
+                    <div id="back-page-right-cont-div2">
+                        <div id="back-page-right-cont-div2-box">
+                            <i class="ri-bank-line"></i>
+                            <h6>Current Balance</h6>
+                            <h1 id="current-balance">$0.00</h1>
+                        </div>
+                        <div id="back-page-right-cont-div2-box">
+                            <i class="ri-bank-line"></i>
+                            <h6>Total Income</h6>
+                            <h1 id="total-income">$0.00</h1>
+                        </div>
+                        <div id="back-page-right-cont-div2-box">
+                            <i class="ri-bank-line"></i>
+                            <h6>Total Expense</h6>
+                            <h1 id="total-expense">$0.00</h1>
+                        </div>
+                        <div id="back-page-right-cont-div2-box">
+                            <i class="ri-bank-line"></i>
+                            <h6>Total Transactions</h6>
+                            <h1 id="total-transactions">0</h1>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="graph">
+                    <div id="graph-left">
+                        <div id="graph-left-top">
+                            <h2>Cash Flow Anallysis</h2>
+                            <img src="data:image/png;base64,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"
+                                alt="">
+                        </div>
+                        <div id="graph-left-bottom">
+                            <h2>All Transactions</h2>
+                            <div id="search-div">
+                                <div id="serch">
+                                    <i class="ri-search-line"></i>
+                                    <input type="text" placeholder="Search transactions...">
+                                </div>
+                                <div id="category">
+                                    <select>
+                                        <option value="">All Types</option>
+                                        <option value="">Income Only</option>
+                                        <option value="">Expense Only</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div id="all-data">
+                                <div id="all-data-div">
+                                    <div>Date</div>
+                                    <div>Description</div>
+                                    <div>Category</div>
+                                    <div>Amount</div>
+                                    <div>Action</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="graph-right">
+                        <div id="mode-box">
+                            <h2>Preferences</h2>
+                            <div id="mode">
+                                <h4>Dark Mode</h4>
+                                <label class="switch">
+                                    <input type="checkbox" id="theme-toggle">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            <div id="reset-data">
+                                <i class="ri-delete-bin-line"></i>
+                                <h4>Reset All Data</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="setting-part">
+                <h2>Settings</h2>
+                <p>Manage your account profile and app formating.</p>
+                <div id="setting-part-div">
+                    <h3>Profile Details</h3>
+                    <div id="profile-div">
+                        <div id="full-name">
+                            <label for="">Full Name</label>
+                            <input type="text">
+                        </div>
+                        <div id="currency">
+                            <label for="">Primary Currency</label>
+                            <select>
+                                <option value="">USD($)</option>
+                                <option value="">EUR(€)</option>
+                                <option value="">GBP(£)</option>
+                                <option value="">INR(₹)</option>
+                                <option value="">JPY(¥)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button>Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <div id="transection-div">
+        <div id="transection-box">
+            <div id="trans-div1">
+                <h2>Add Transaction</h2>
+                <div id="cross">X</div>
+            </div>
+            <div id="trans-div2">
+                <label for="">Type</label>
+                <select id="transaction-type">
+                    <option value="Expense">Expense</option>
+                    <option value="Income">Income</option>
+                </select>
+            </div>
+            <div id="trans-div3">
+                <label for="">Description</label>
+                <input id="transaction-description" type="text" placeholder="e.g. Amazone, Salary, Coffee">
+            </div>
+            <div id="trans-div4">
+                <div id="amount">
+                    <label for="">Amount</label>
+                    <input type="number" id="transaction-amount">
+                </div>
+                <div id="date">
+                    <label for="">Date</label>
+                    <input type="date" id="transaction-date">
+                </div>
+            </div>
+            <div id="trans-div5">
+                <label for="">Category</label>
+                <select id="transaction-category">
+                    <option value="" selected disabled>Select a category</option>
+                    <option value="Food & Dining">Food & Dining</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Recharge & Bill">Recharge & Bill</option>
+                    <option value="Petrol & Auto">Petrol & Auto</option>
+                    <option value="Utilities">Utilities</option>
+                    <option value="Salary">Salary</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div id="trans-div6">
+                <button id="save-transaction-btn">Save Transaction</button>
+            </div>
+        </div>
+    </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
